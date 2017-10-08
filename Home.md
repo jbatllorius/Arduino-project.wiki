@@ -6,7 +6,61 @@ Will you be able to solve it before all hell breaks loose?
 In the following categories you will find the whole development process of AMOK, from it's ideation to the final results.
 
 # **CONTENTS**
-### IDEATION PHASE   
-Here you can find some of the ideas we considered doing for this subject  
-* Brainstorming 
-* Project description
+### IDEATION   
+_Here you can find some of the products we considered doing for this subject and a detailed explanation about the idea behind AMOK itself_
+
+Brainstorming
+
+Final idea
+
+### CONCEPT DEVELOPMENT
+_Here you can find the first steps on AMOK's creation_
+
+Project description
+
+Main features
+
+Flow diagram
+
+Pseudocode
+
+###SOFTWARE DEVELOPMENT
+_Here you can find AMOK's virtual core_
+
+MP3 player
+
+Hook controls
+
+Mystery buttons
+
+Start buttons
+
+Timer
+
+PANIC button
+
+Clue release
+
+###HARDWARE DEVELOPMENT
+_Here you can find AMOK's physical core_
+
+Prototype requirements
+
+Hardware list
+
+Connection diagram
+
+###IMPLEMENTATION
+_Here you will find the final results of project AMOK_
+
+Prototype
+
+Code
+
+Visual documentation
+
+Future improvements
+
+License
+
+Conclusions
