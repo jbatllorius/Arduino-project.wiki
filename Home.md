@@ -16,7 +16,7 @@ Final idea
 ### CONCEPT DEVELOPMENT
 _Here you can find the first steps on AMOK's creation_
 
-Project description
+[Project description](https://github.com/jbatllorius/Arduino-project/wiki/Project-description)
 
 Main features
 
