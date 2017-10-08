@@ -24,7 +24,7 @@ Flow diagram
 
 Pseudocode
 
-###SOFTWARE DEVELOPMENT
+### SOFTWARE DEVELOPMENT
 _Here you can find AMOK's virtual core_
 
 MP3 player
@@ -41,7 +41,7 @@ PANIC button
 
 Clue release
 
-###HARDWARE DEVELOPMENT
+### HARDWARE DEVELOPMENT
 _Here you can find AMOK's physical core_
 
 Prototype requirements
@@ -50,7 +50,7 @@ Hardware list
 
 Connection diagram
 
-###IMPLEMENTATION
+### IMPLEMENTATION
 _Here you will find the final results of project AMOK_
 
 Prototype
