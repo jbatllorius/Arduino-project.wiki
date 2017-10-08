@@ -4,3 +4,9 @@ Welcome! We are Jose Luna and Jordi Batlló, and in this page we will be explain
 Will you be able to solve it before all hell breaks loose?
 
 In the following categories you will find the whole development process of AMOK, from it's ideation to the final results.
+
+# **CONTENTS**
+### IDEATION PHASE   
+Here you can find some of the ideas we considered doing for this subject  
+* Brainstorming 
+* Project description
