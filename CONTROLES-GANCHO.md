@@ -1,1 +1,0 @@
-pues los putos controles del puto gancho van así:
