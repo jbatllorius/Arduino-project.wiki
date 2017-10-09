@@ -29,7 +29,7 @@ _Here you can find AMOK's virtual core_
 
 MP3 player
 
-Hook controls
+[Hook controls](https://github.com/jbatllorius/Arduino-project/wiki/CONTROLES-GANCHO)
 
 Mystery buttons
 
