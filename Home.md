@@ -9,7 +9,7 @@ In the following categories you will find the whole development process of AMOK,
 ### IDEATION   
 _Here you can find some of the products we considered doing for this subject and a detailed explanation about the idea behind AMOK itself_
 
-Brainstorming
+[Brainstorming](https://github.com/jbatllorius/Arduino-project/wiki/Brainstorming)
 
 Final idea
 
