@@ -86,7 +86,7 @@ void mayhem() {
 
 In this trial we added some control variables to change the countdown mode from minutes to seconds when the last minute is reached and the two blinking dots that separate minutes from seconds. However, we had several problems with the display as it was hard to find where exactly to put some changes we wanted so that they could be executed correctly.
 
-````javascript
+```javascript
 #include <TM1637Display.h>
 
 /*This code was modified from pablobacho's TM1627FinalCountdown.ino repository on GitHub
@@ -252,7 +252,7 @@ void blnk()
 
 The definitive code for the modules included the activation button, the mode changes and a 4 minute stop when players run out of time as a punishment.
 
-````javascript
+```javascript
 #include <TM1637Display.h>
 
 /*This code was modified from pablobacho's TM1627FinalCountdown.ino repository on GitHub
