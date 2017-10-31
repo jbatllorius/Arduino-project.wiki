@@ -1,13 +1,13 @@
 To have a visual display for the timer AMOK uses, we incorporated four TM-1637 segment display modules that allow us to show the players the time they still have until the end of the game.
 We made several trial codes on this modules as they work with byte variables and hexadecimal controllers, but fortunately they have their own library which eased working with them.
 
-### TM-1637 modules
+# TM-1637 modules
 
 The image below, which was taken from this [page](http://arduinolearning.com/code/tm1637-7-segment-display-example.php) shows the connection diagram of the module to an Arduino board. We need to use the CLK and DIO pins to control the segment display, and the VCC and GND for energy supply. 
 
 [[https://github.com/jbatllorius/Arduino-project/blob/master/TM%201637.png]]
 
-### Countdown code 1.0
+## Countdown code 1.0
 
 Our first take on this components was to make a working countdown from 4 minutes. We had to learn about how to use byte variables and how the display of the module worked.
 
@@ -82,7 +82,7 @@ void mayhem() {
 }
 ```
 
-### Countdown code 1.3
+## Countdown code 1.3
 
 In this trial we added some control variables to change the countdown mode from minutes to seconds when the last minute is reached and the two blinking dots that separate minutes from seconds. However, we had several problems with the display as it was hard to find where exactly to put some changes we wanted so that they could be executed correctly.
 
@@ -248,7 +248,7 @@ void blnk()
 }
 ```
 
-### Final Countdown (pararapa pararapapa...)
+## Final Countdown (pararapa pararapapa...)
 
 The definitive code for the modules included the activation button, the mode changes and a 4 minute stop when players run out of time as a punishment.
 
