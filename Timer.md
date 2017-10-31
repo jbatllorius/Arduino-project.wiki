@@ -3,4 +3,4 @@ We made several trial codes on this modules as they work with byte variables and
 
 ### TM-1637 modules
 
-![kgraneg](Arduino-project/TM 1637.png)
+![module](Arduino-project/TM 1637.png)
