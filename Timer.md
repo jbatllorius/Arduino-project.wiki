@@ -3,4 +3,4 @@ We made several trial codes on this modules as they work with byte variables and
 
 ### TM-1637 modules
 
-The image below, which was taken from this page [[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+The image below, which was taken from this page
