@@ -1,5 +1,3 @@
-### Instructions
-
 1.  You must work together. AMOK won’t respond to single challenger commands.
 
 2.  Your goal is to reach the “?” cube. In order to do so, you must direct the hook and make it descend over the target. If you manage to touch the “?” cube, the challenge will end and you will be given an important clue.
