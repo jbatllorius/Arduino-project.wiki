@@ -33,7 +33,7 @@ Mystery buttons
 
 Start buttons
 
-Timer
+[Timer](https://github.com/jbatllorius/Arduino-project/wiki/Timer)
 
 PANIC button
 
