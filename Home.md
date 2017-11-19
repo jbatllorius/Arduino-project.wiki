@@ -31,7 +31,7 @@ MP3 player
 
 [Timer](https://github.com/jbatllorius/Arduino-project/wiki/Timer)
 
-PANIC button
+[PANIC button](https://github.com/jbatllorius/Arduino-project/wiki/PANIC-button)
 
 Clue release
 
