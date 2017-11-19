@@ -1,4 +1,4 @@
-Amok's basic feature is the guided hook that the players must use to complete the game. Its movement is controlled through two NEMA 17 step motors wich are conected to the threaded guides the hook is fixed to.
+AMOK's basic feature is the guided hook that the players must use to complete the game. Its movement is controlled through two NEMA 17 step motors wich are conected to the threaded guides the hook is fixed to.
 
 IMAGEN NEMA
 
