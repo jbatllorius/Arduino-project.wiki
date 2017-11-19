@@ -9,5 +9,7 @@ IMAGEN FUNCIONAMIENTO
 To control this movement we used a simple Stepmotor code we got from HERE and added our own variables and conditions to make it work with the separated inputs from the players like it's shown below:
 
 ´´´javascript
+
 CODIGO
+
 ´´´
