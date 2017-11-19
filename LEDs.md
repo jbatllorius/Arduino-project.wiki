@@ -2,7 +2,9 @@ Since AMOK's walls are made of methacrylate, we came up with an idea that could 
 
 FOTO EJEMPLO
 
-Therefore, we decided to engrave the walls in the laser cutter and add LED sequences under it so that we could add visual effects to the challenge. Using 220V LEDs, we designed several patterns for each event. To do so, we had to control each one of the 3 color pins from the LED strip (RGB) to get the color we wanted and turn it on and off at will, and after several trials it came out like this:
+Therefore, we decided to engrave the walls in the laser cutter and add light sequences under it so that we could use visual effects in the challenge using 220V LEDs. We designed several patterns for each event, and to do so we had to control each one of the 3 color pins from the LED strip (RGB) to get the color we wanted and turn it on and off at will.
+
+After several trials it came out like this:
 
 ```javascript
 
