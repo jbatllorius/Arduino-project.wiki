@@ -27,7 +27,7 @@ MP3 player
 
 [Hook controls](https://github.com/jbatllorius/Arduino-project/wiki/Hook-controls)
 
-[Player boards](https://github.com/jbatllorius/Arduino-project/wiki/Buttons)
+[Player boards](https://github.com/jbatllorius/Arduino-project/wiki/Player-boards)
 
 [Timer](https://github.com/jbatllorius/Arduino-project/wiki/Timer)
 
