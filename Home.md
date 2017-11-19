@@ -51,7 +51,7 @@ _Here you will find the final results of project AMOK_
 
 Prototype
 
-[Instructions](https://github.com/jbatllorius/Arduino-project/wiki/Project-description)
+[Instructions](https://github.com/jbatllorius/Arduino-project/wiki/Instructions)
 
 Code
 
