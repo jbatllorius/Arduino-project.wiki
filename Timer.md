@@ -21,7 +21,6 @@ The 2.0 trial, which you can find [here](https://github.com/jbatllorius/Arduino-
 The definitive code for the modules included the activation button, the mode changes and a 4 minute stop when players run out of time as a punishment.
 
 ```javascript
-#include <TM1637Display.h>
 
 /*This code was modified from pablobacho's TM1627FinalCountdown.ino repository on GitHub
    (https://gist.github.com/pablobacho/e94ef8af001e76901ae1)
