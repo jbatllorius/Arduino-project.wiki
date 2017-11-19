@@ -27,9 +27,7 @@ MP3 player
 
 [Hook controls](https://github.com/jbatllorius/Arduino-project/wiki/Hook-controls)
 
-Mystery buttons
-
-Start buttons
+Buttons
 
 [Timer](https://github.com/jbatllorius/Arduino-project/wiki/Timer)
 
