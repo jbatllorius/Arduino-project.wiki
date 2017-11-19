@@ -13,7 +13,7 @@ Our first take on this components, which you can find [here](Arduino-project/Rel
 
 The following versions were light modifications on the 1.0 code, where we aimed to understand the whole process and start to add our own functions and processes to run it like we needed.
 
-The 2.0 trial, which you can find [here](Arduino-project/Reloj_prueba_2/Reloj_prueba_1/Reloj_prueba_1.ino), was the last prototype version. We added some control variables to change the countdown mode from minutes to seconds when the last minute is reached and the two blinking dots that separate minutes from seconds. However, we had several problems with the display as it was hard to find where to put some changes we wanted to add so that they could be runned correctly.
+The 2.0 trial, which you can find [here](https://github.com/jbatllorius/Arduino-project/blob/master/Reloj_prueba_2/Reloj_prueba_1/Reloj_prueba_1.ino), was the last prototype version. We added some control variables to change the countdown mode from minutes to seconds when the last minute is reached and the two blinking dots that separate minutes from seconds. However, we had several problems with the display as it was hard to find where to put some changes we wanted to add so that they could be runned correctly.
 
 
 ## Final Countdown (pararapa pararapapa...)
