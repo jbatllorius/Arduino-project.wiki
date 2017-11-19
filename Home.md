@@ -20,8 +20,6 @@ Main features
 
 Flow diagram
 
-Pseudocode
-
 ### SOFTWARE DEVELOPMENT
 _Here you can find AMOK's virtual core_
 
