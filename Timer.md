@@ -9,7 +9,7 @@ The image below, which was taken from this [page](http://arduinolearning.com/cod
 
 ## Countdown code trial versions
 
-Our first take on this components, which you can find [here](Arduino-project/Reloj_prueba_1/Reloj_prueba_1.ino), was to make a working countdown from 4 minutes. We had to learn about how to use byte variables and how the display of the module worked.
+Our first take on this components, which you can find [here](https://github.com/jbatllorius/Arduino-project/blob/master/Reloj_prueba_1/Reloj_prueba_1.ino), was to make a working countdown from 4 minutes. We had to learn about how to use byte variables and how the display of the module worked.
 
 The following versions were light modifications on the 1.0 code, where we aimed to understand the whole process and start to add our own functions and processes to run it like we needed.
 
