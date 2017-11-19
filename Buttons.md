@@ -34,22 +34,22 @@ When AMOK is in hibernation mode, pressing any of them will turn it on. The game
 
 The two buttons that are left in each board are known as MYSTERY buttons. When pressed during the challenge, they trigger a random event between the ones below:
 
-   -HOME: this functions returns the hook to the starting position.
+   * HOME: this functions returns the hook to the starting position.
 
-   -BLOOPER: this function plays a silly sound.
+   * BLOOPER: this function plays a silly sound.
 
-   -RUN FORREST: this function makes the target cube spin 3x faster for 10 seconds.
+   * RUN FORREST: this function makes the target cube spin 3x faster for 10 seconds.
 
-   -PITCH BLACK: this function turns off AMOK's lights for 10 seconds.
+   * PITCH BLACK: this function turns off AMOK's lights for 10 seconds.
 
 Each event has a determined probability of getting triggered, as they do not have the same consequences for the players:
 
-   -HOME: 5%
+   * HOME: 5%
 
-   -BLOOPER: 50%
+   * BLOOPER: 50%
 
-   -RUN FORREST: 15%
+   * RUN FORREST: 15%
 
-   -PITCH BLACK: 30%
+   * PITCH BLACK: 30%
 
 This way we can ensure that the players don't have more trouble than it is intended to during their challenge.
