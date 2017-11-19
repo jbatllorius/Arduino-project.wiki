@@ -53,3 +53,13 @@ Each event has a determined probability of getting triggered, as they do not hav
    * PITCH BLACK: 30%
 
 This way we can ensure that the players don't have more trouble than it is intended to during their challenge.
+
+## Code
+
+With all that in mind, we developed the code for the buttons in functions that could be called whenever nneded. It turned out like this:
+
+```javascript
+
+CODIGO
+
+```
