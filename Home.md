@@ -25,7 +25,7 @@ _Here you can find AMOK's virtual core_
 
 MP3 player
 
-LEDs
+[LEDs](https://github.com/jbatllorius/Arduino-project/wiki/LEDs)
 
 [Hook controls](https://github.com/jbatllorius/Arduino-project/wiki/Hook-controls)
 
