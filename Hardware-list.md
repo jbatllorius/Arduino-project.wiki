@@ -54,6 +54,12 @@ To make AMOK's first prototype we used a big amount of electronic components whi
   <img width="400" height="400" src="https://github.com/jbatllorius/Arduino-project/blob/master/BUTTON%20(600-400).jpg">
 </p>
 
+1. **Push button**(x1): works as the PANIC button. Once pressed it has to be turned to return to its original position.
+
+<p align="left">
+  <img width="400" height="400" src="https://github.com/jbatllorius/Arduino-project/blob/master/PANIC(361-361).jpg">
+</p>
+
 1. **PCB boards**(x??): Soldering ready boards to put the final circuitry in a compact format.
 
 <p align="left">
