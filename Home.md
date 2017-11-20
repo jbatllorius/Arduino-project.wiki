@@ -57,7 +57,7 @@ Code
 
 Visual documentation
 
-### CCONCLUSIONS
+### AMOK
 _Here you will find the project conclusions and the license_
 
 Future improvements
