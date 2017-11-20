@@ -1,5 +1,7 @@
 As we said, our project was about making a scape room game. While developing this idea, we had several further brainstorming sessions in which we tried to come up with an innovative challenge. It was during this sessions when AMOK appeared.
 
+FOTO DIBUJITOS LIBRETA
+
 AMOK was born from a redesign of the typical catching hooks you can find in every arcade complex. The goal of this games is to reach a prize from the bottom of the box with a joystick controlled hook. Once you put it over the toy/teddy bear/ball... you want, you press a button and the hook descends and closes its arms. If you are lucky, it catches the prize and drops it in the release vault. 
 
 ![](https://github.com/jbatllorius/Arduino-project/blob/master/GARRA.png)
