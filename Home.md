@@ -23,7 +23,7 @@ Flow diagram
 ### SOFTWARE DEVELOPMENT
 _Here you can find AMOK's virtual core_
 
-MP3 player
+[MP3 player](https://github.com/jbatllorius/Arduino-project/wiki/MP3-player)
 
 [LEDs](https://github.com/jbatllorius/Arduino-project/wiki/LEDs)
 
