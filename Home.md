@@ -42,7 +42,7 @@ _Here you can find AMOK's physical core_
 
 Prototype requirements
 
-https://github.com/jbatllorius/Arduino-project/wiki/Hardware-list
+[Hardware list](https://github.com/jbatllorius/Arduino-project/wiki/Hardware-list)
 
 Connection diagram
 
