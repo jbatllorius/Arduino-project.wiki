@@ -1,16 +1,16 @@
-## IDEATION
+### IDEATION
 
 [Brainstorming](https://github.com/jbatllorius/Arduino-project/wiki/Brainstorming)
 
 [Final idea](https://github.com/jbatllorius/Arduino-project/wiki/Final-Idea)
 
-## CONCEPT DEVELOPMENT
+### CONCEPT DEVELOPMENT
 
 Main features
 
 Flow diagram
 
-## SOFTWARE DEVELOPMENT
+### SOFTWARE DEVELOPMENT
 
 [MP3 player](https://github.com/jbatllorius/Arduino-project/wiki/MP3-player)
 
@@ -26,7 +26,7 @@ Flow diagram
 
 [Clue release](https://github.com/jbatllorius/Arduino-project/wiki/Clue-release)
 
-## HARDWARE DEVELOPMENT
+### HARDWARE DEVELOPMENT
 
 Prototype requirements
 
@@ -34,7 +34,7 @@ Prototype requirements
 
 Connection diagram
 
-## IMPLEMENTATION
+### IMPLEMENTATION
 
 Prototype
 
@@ -44,7 +44,7 @@ Code
 
 Visual documentation
 
-## AMOK
+### AMOK
 
 Future improvements
 
