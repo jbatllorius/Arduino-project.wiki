@@ -35,7 +35,7 @@ _Here you can find AMOK's virtual core_
 
 [PANIC button](https://github.com/jbatllorius/Arduino-project/wiki/PANIC-button)
 
-Clue release
+[Clue release](https://github.com/jbatllorius/Arduino-project/wiki/Clue-release)
 
 ### HARDWARE DEVELOPMENT
 _Here you can find AMOK's physical core_
