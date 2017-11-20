@@ -4,6 +4,8 @@ FOTO EJEMPLO
 
 Therefore, we decided to engrave the walls in the laser cutter and add light sequences under it so that we could use visual effects in the challenge using 220V LEDs. We designed several patterns for each event, and to do so we had to control each one of the 3 color pins from the LED strip (RGB) to get the color we wanted and turn it on and off at will.
 
+![](https://github.com/jbatllorius/Arduino-project/blob/master/LEDs%20color%20scheme.png)
+
 After several trials it came out like this:
 
 ```javascript
