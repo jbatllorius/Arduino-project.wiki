@@ -1,4 +1,4 @@
-AMOK's basic feature is the guided hook that the players must use to complete the game. Its movement is controlled through two NEMA 17 step motors wich are mounted onto the threaded guides the hook is fixed to. NEMA stepmotors need an A4988 driver that allows them to be coded from the arduino as basic stepmotors. 
+AMOK's basic feature is the guided hook that the players must use to complete the game. Its movement is controlled through two NEMA 17 step motors wich are mounted onto the threaded guides the hook is fixed to. The NEMA 17 need an A4988 driver that allows them to be coded from the arduino as basic stepmotors. 
 
 ![](https://github.com/jbatllorius/Arduino-project/blob/master/NEMA.jpg)
 ![](https://github.com/jbatllorius/Arduino-project/blob/master/driver.jpeg)
