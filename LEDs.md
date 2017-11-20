@@ -8,7 +8,7 @@ Therefore, we decided to engrave the walls in the laser cutter and add light seq
 
 ![](https://github.com/jbatllorius/Arduino-project/blob/master/LEDs%20color%20scheme.png)
 
-After several trials it came out like this:
+After several trials (which you can find here) it came out like this:
 
 ```javascript
 
