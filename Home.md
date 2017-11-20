@@ -57,6 +57,9 @@ Code
 
 Visual documentation
 
+### CCONCLUSIONS
+_Here you will find the project conclusions and the license_
+
 Future improvements
 
 License
