@@ -3,3 +3,9 @@ As AMOK was designed to be a scape room game, when players complete the challeng
 IMAGEN CAJITA CON SERVO
 
 It works with a Servomotor which is connected to the arduino board. When the hook reaches the target cube, it sends a signal to the board that triggers the servo, opening the boxs' lid. This was made through modifying the [Knob](https://github.com/jbatllorius/Arduino-project/blob/master/SERVO/Knob) example from the Servo library for Arduino.
+
+```javascript
+
+codigo
+
+```
