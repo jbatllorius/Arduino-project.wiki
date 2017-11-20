@@ -4,7 +4,7 @@ AMOK was born from a redesign of the typical catching hooks you can find in ever
 
 ![](https://github.com/jbatllorius/Arduino-project/blob/master/GARRA.png)
 
-AMOK uses this concept but with a revolutionary feature: it splits the controls of the hook between four players so that they must communicate in order to move it correctly. It also adds a bit more difficulty by giving the target some movement, so that the players spend some time positionng the hook. On top of this, AMOK uses a wide range of resources like sounds, lights and surprise events that make it really eye catching and take the experience of playing it to a whole new level.
+AMOK uses this concept but with a revolutionary feature: it splits the controls of the hook between four players so that they must communicate in order to move it correctly. It also adds a bit more difficulty by giving the target some movement, so that the players spend some time positioning the hook. On top of this, AMOK uses a wide range of resources like sounds, lights and surprise events that make it really eye catching and take the experience of playing it to a whole new level.
 
 IMAGEN AMOK
 
