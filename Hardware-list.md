@@ -1,4 +1,4 @@
-To make AMOK's first prototype we used a big amount of components which are listed below:
+To make AMOK's first prototype we used a big amount of electronic components which are listed below:
 
 1. **Arduino MEGA**(x2): Arduino's biggest boards, one controls the buttons and the other works as the central brain of the game.
 
