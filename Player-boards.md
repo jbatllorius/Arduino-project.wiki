@@ -36,7 +36,7 @@ The two buttons that are left in each board are known as MYSTERY buttons. When p
 
    * HOME: this functions returns the hook to the starting position.
 
-   * BLOOPER: this function plays a silly sound.
+   * MOCK: this function plays a silly sound or mocks the players to distract them.
 
    * RUN FORREST: this function makes the target cube spin 3x faster for 10 seconds.
 
@@ -46,7 +46,7 @@ Each event has a determined probability of getting triggered, as they do not hav
 
    * HOME: 5%
 
-   * BLOOPER: 50%
+   * MOCK: 50%
 
    * RUN FORREST: 15%
 
