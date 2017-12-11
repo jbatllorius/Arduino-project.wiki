@@ -22,7 +22,8 @@ On top of that, the button represents only one half of an order for the hook, wh
   <img width="650" height="410" src="https://github.com/jbatllorius/Arduino-project/blob/master/Organization.png">
 </p>
 
-Each player will also have a DESCEND button:
+So that, for example, when player 1 presses his/her X axis movement button, player 3 must press it too if they want the axis to actually execute the order given.
+Below this movement buttons, each player will also have a DESCEND button:
 
 <p align="center">
   <img width="650" height="410" src="https://github.com/jbatllorius/Arduino-project/blob/master/Descend%20button.png">
