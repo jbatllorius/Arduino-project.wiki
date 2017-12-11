@@ -44,48 +44,52 @@ int count = 400;
 //Whith this array, we are setting 4 byte variables that will represent the 4 digits in the module display
 byte data[] = {0, 0, 0, 0};
 
-int boton = 8;
-int start = 0;
+int boton = 4;
+int start_time = 0;
 byte k = 0b10000000;
 int change = 1;
+int data0 = 0;
 
 
 void setup()
 {
   pinMode(boton, INPUT_PULLUP);
   pinMode(13, OUTPUT);
+
+  data0 = 0;
+  Serial.begin(9600);
 }
 
 void loop()
 {
-  //This if works as a variable switch that reads the button in order to start the countdown
-  if (digitalRead(boton) == HIGH)
+  if (digitalRead(boton) == LOW)
   {
-    start = 1;
+   
+    start_time = 1;
     data[0] = 0b01000000;
   }
-
-  //This is the block that controls the countdown 
-  if (start == 1)
+    Serial.println("It's in");
+  // This is the block that controls the countdown.
+  if (start_time == 1)
   {
-    //This also works as a variable switch, which changes the countdown mode when time reaches the last minute
-    if ((data[0] == 0b01000000) && (count == 100))
+    // This also works as a variable switch, which changes the countdown mode when time reaches the last minute.
+    if ((count == 0)&&(data0==1))
     {
-      //This sets the mode to mayhem
+      // This sets the mode to mayhem.
       change = 2;
-      //Count is set in 59:99, as it works only in the last minute
+      // Count is set in 59:99, as it works only in the last minute.
       count = 5999;
-      //Delay is set to 1 milisecond aas this mode runs in seconds and hundredths
+      // Delay is set to 1 milisecond aas this mode runs in seconds and hundredths.
       SPEED = 1;
     }
 
-    //This condition gets triggered when the countdown ends. It returns the module to the stanby phase and delays
-    // it for 4 minutes as a ounishment for the players for not wining the game in time
+    // This condition gets triggered when the countdown ends. It returns the module to the stanby phase and delays
+    // it for 4 minutes as a punishment for the players for not wining the game in time.
     if (count == 0)
     {
       standby();
       delay(240000);
-      //This command takes the program to the "reset vector" memory zone, from which the program will start again
+      // This command takes the program to the "reset vector" memory zone, from which the program will start again.
       asm("jmp 0x0000"); 
     }
     
@@ -94,12 +98,14 @@ void loop()
     blnk();
   }
 
-  //This if statement contains the function that puts the module on standby
-  if (start == 0)
+  // This if statement contains the function that puts the module on standby.
+  if (start_time == 0)
   {
     standby();
   }
 }
+
+
 
 ///////////////////////////////////////////////FUNCTIONS/////////////////////////////////////////////
 //This function contains the switch which controls the countdown modes (basic mode and last minute mayhem)
@@ -124,8 +130,8 @@ void state() {
 
     //This case controls the mayhem countdown of the module
     case 2:
-      //This funtion writes a number in the first segment, instead of a -
-      data[0] = display.encodeDigit(count / 1000 % 10);
+      //This is used to change the display in the first segment from - to actual numbers
+      data0=1;
       //As this mode runs in seconds and hundreths, it just substracts 1 each time
       count--;
       break;
@@ -143,6 +149,10 @@ void screen()
   data[3] = display.encodeDigit(count / 1 % 10);
   data[2] = display.encodeDigit(count / 10 % 10);
   data[1] = display.encodeDigit(count / 100 % 10) + k;
+  if(data0==1)
+  {
+    data[0] = display.encodeDigit(count / 1000 % 10);
+  }
 
   //The function display.setSegments() is the function that will define the array "data" as the element to be represented on screen
   display.setSegments(data);
@@ -179,4 +189,5 @@ void blnk()
     k = 0b00000000;
   }
 }
+
 ```
