@@ -318,7 +318,6 @@ void ON()
     ON_ctrl = true;
     delay(3000);
     START_ctrl = true;
-    Serial.println("ha ehco el ledon");
     Serial.println(START_ctrl);
   }
 }
@@ -332,7 +331,6 @@ void START()
     digitalWrite(start_OUT, HIGH);
     gamestarted = true;
     ON_ctrl = false;
-    Serial.println("ha ehco el start");
     Serial.println(ON_ctrl);
   }
 }
