@@ -62,6 +62,6 @@ _Here you will find the project conclusions and the license_
 
 Future improvements
 
-License
+**[License](https://github.com/jbatllorius/Arduino-project/wiki/License)**
 
 Conclusions
