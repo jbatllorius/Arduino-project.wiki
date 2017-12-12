@@ -40,7 +40,7 @@ _Here you can find AMOK's virtual core_
 ### HARDWARE DEVELOPMENT
 _Here you can find AMOK's physical core_
 
-Prototype requirements
+[Pinout scheme](https://github.com/jbatllorius/Arduino-project/wiki/Pinout-scheme)
 
 [Hardware list](https://github.com/jbatllorius/Arduino-project/wiki/Hardware-list)
 
