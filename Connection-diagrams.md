@@ -2,15 +2,15 @@ As AMOK has many components that must work together and it would be really diffi
 
 [Buttons connection](https://github.com/jbatllorius/Arduino-project/wiki/Buttons-connection)
 
-DFPlayer
+[DFPlayer connection](https://github.com/jbatllorius/Arduino-project/wiki/DFPlayer-connection)
 
-NEMA and drivers
+[NEMA connection](https://github.com/jbatllorius/Arduino-project/wiki/NEMA-connection)
 
-Servo
+[Servo connection](https://github.com/jbatllorius/Arduino-project/wiki/Servo-connection)
 
-Stepmotor
+[Step motor connection](https://github.com/jbatllorius/Arduino-project/wiki/Step motor-connection)
 
-TM 1637
+[TM-1637 connection](https://github.com/jbatllorius/Arduino-project/wiki/TM-1637-connection)
 
-Relays
+[Relay connection](https://github.com/jbatllorius/Arduino-project/wiki/Relay-connection)
 
