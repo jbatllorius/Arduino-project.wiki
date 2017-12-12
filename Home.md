@@ -55,8 +55,8 @@ _Here you will find the final results of project AMOK_
 ### AMOK
 _Here you will find the project conclusions and the license_
 
-Future improvements
+**[Future improvements](https://github.com/jbatllorius/Arduino-project/wiki/Future-improvements)**
 
 **[License](https://github.com/jbatllorius/Arduino-project/wiki/License)**
 
-Conclusions
+**[Conclusions](https://github.com/jbatllorius/Arduino-project/wiki/Conclusions)**
