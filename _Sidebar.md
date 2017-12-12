@@ -4,7 +4,7 @@
 
 [Final idea](https://github.com/jbatllorius/Arduino-project/wiki/Final-Idea)
 
-Flow diagram
+[Flowcharts](https://github.com/jbatllorius/Arduino-project/wiki/Flowcharts)
 
 ### SOFTWARE DEVELOPMENT
 
