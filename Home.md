@@ -49,7 +49,7 @@ Prototype requirements
 ### IMPLEMENTATION
 _Here you will find the final results of project AMOK_
 
-Prototype
+[Prototype](https://github.com/jbatllorius/Arduino-project/wiki/Prototype)
 
 [Instructions](https://github.com/jbatllorius/Arduino-project/wiki/Instructions)
 
