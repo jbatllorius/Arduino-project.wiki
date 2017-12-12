@@ -42,8 +42,8 @@ Flow diagram
 
 ### AMOK
 
-Future improvements
+**[Future improvements](https://github.com/jbatllorius/Arduino-project/wiki/Future-improvements)**
 
 **[License](https://github.com/jbatllorius/Arduino-project/wiki/License)**
 
-Conclusions
+**[Conclusions](https://github.com/jbatllorius/Arduino-project/wiki/Conclusions)**
