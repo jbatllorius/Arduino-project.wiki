@@ -1,1 +1,0 @@
-We made a presentation video for AMOK which you can find [here](https://vimeo.com/246875831). Even so, there are many videos that were made 
