@@ -24,7 +24,7 @@ Flow diagram
 
 ### HARDWARE DEVELOPMENT
 
-Prototype requirements
+[Pinout scheme](https://github.com/jbatllorius/Arduino-project/blob/master/PINOUT%20AMOK%20-%20Hoja%201.pdf)
 
 [Hardware list](https://github.com/jbatllorius/Arduino-project/wiki/Hardware-list)
 
@@ -32,19 +32,18 @@ Prototype requirements
 
 ### IMPLEMENTATION
 
-Prototype
+[Prototype](https://github.com/jbatllorius/Arduino-project/wiki/Prototype)
 
 [Instructions](https://github.com/jbatllorius/Arduino-project/wiki/Instructions)
 
-Code
+[Code](https://github.com/jbatllorius/Arduino-project/wiki/Code)
 
-Visual documentation
+[Final video](https://vimeo.com/246875831)
 
 ### AMOK
 
 Future improvements
 
-License
+**[License](https://github.com/jbatllorius/Arduino-project/wiki/License)**
 
 Conclusions
-
