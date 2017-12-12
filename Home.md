@@ -13,7 +13,7 @@ _Here you can find some of the products we considered doing for this subject and
 
 [Final idea](https://github.com/jbatllorius/Arduino-project/wiki/Final-Idea)
 
-Flow diagram
+[Flowcharts](https://github.com/jbatllorius/Arduino-project/wiki/Flowcharts)
 
 ### SOFTWARE DEVELOPMENT
 _Here you can find AMOK's virtual core_
