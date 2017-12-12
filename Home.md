@@ -55,7 +55,7 @@ Prototype
 
 [Code](https://github.com/jbatllorius/Arduino-project/wiki/Code)
 
-[Audiovisual content](https://github.com/jbatllorius/Arduino_project/wiki/Audiovisual-content)
+[Final video](https://vimeo.com/246875831)
 
 ### AMOK
 _Here you will find the project conclusions and the license_
