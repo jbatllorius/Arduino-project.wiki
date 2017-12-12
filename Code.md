@@ -1,0 +1,1 @@
+As we used three boards (two MEGA and one UNO) to make AMOK, we have separated the code for each one. To make it easier for people to get it, and as the code is so big that embedding it under this lines would be messy, in the next [link](https://github.com/jbatllorius/Arduino-project/tree/master/CODE) you can find the documents for each board, which contain the commented code.
