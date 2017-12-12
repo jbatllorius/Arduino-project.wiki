@@ -32,7 +32,7 @@ Prototype requirements
 
 [Hardware list](https://github.com/jbatllorius/Arduino-project/wiki/Hardware-list)
 
-Connection diagram
+[Connection diagrams](https://github.com/jbatllorius/Arduino-project/wiki/Connection-diagrams)
 
 ### IMPLEMENTATION
 
