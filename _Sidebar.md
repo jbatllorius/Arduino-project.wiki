@@ -4,10 +4,6 @@
 
 [Final idea](https://github.com/jbatllorius/Arduino-project/wiki/Final-Idea)
 
-### CONCEPT DEVELOPMENT
-
-Main features
-
 Flow diagram
 
 ### SOFTWARE DEVELOPMENT
