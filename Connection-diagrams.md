@@ -8,7 +8,7 @@ As AMOK has many components that must work together and it would be really diffi
 
 [Servo connection](https://github.com/jbatllorius/Arduino-project/wiki/Servo-connection)
 
-[Step motor connection](https://github.com/jbatllorius/Arduino-project/wiki/Step motor-connection)
+[Step motor connection](https://github.com/jbatllorius/Arduino-project/wiki/Step-motor-connection)
 
 [TM-1637 connection](https://github.com/jbatllorius/Arduino-project/wiki/TM-1637-connection)
 
