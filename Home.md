@@ -13,11 +13,6 @@ _Here you can find some of the products we considered doing for this subject and
 
 [Final idea](https://github.com/jbatllorius/Arduino-project/wiki/Final-Idea)
 
-### CONCEPT DEVELOPMENT
-_Here you can find the first steps on AMOK's creation_
-
-Main features
-
 Flow diagram
 
 ### SOFTWARE DEVELOPMENT
